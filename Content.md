@@ -1,0 +1,5 @@
+- <a href="https://github.com/iGotYourBack/TimePlayed/blob/master/README.md#features">Features</a>
+- <a href="https://github.com/iGotYourBack/TimePlayed/blob/master/README.md#commands">Commands</a>
+- Customization/config
+- Issues/bugs/suggestions
+- Self-hosting
