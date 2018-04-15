@@ -1,0 +1,1 @@
+Welcome to the official wiki of TimePlayed. If you need any more information, please feel free to contact me on discord (xVaql#4581).
