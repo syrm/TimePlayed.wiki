@@ -1,6 +1,6 @@
 ## Command list
 This is a list of commands from my bot. Click on the commands to view their full description.
-_()_ argument is necessary, _[]_ argument is optional.
+( ) argument is necessary, [ ] argument is optional.
 <br>**Note: the default prefix is `!!`, but the prefix can be changed!**
 - !!<a href="https://github.com/iGotYourBack/TimePlayed/blob/master/README.md#timeplayed-user">timeplayed</a> [@user] [game]
 - !!<a href="https://github.com/iGotYourBack/TimePlayed/blob/master/README.md#status-user">status</a> [@user]
