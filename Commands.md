@@ -1,4 +1,4 @@
-### Command list
+## Command list
 This is a list of commands from my bot. Click on the commands to view their full description.
 _()_ argument is necessary, _[]_ argument is optional.
 <br>**Note: the default prefix is `!!`, but the prefix can be changed!**
@@ -11,6 +11,7 @@ _()_ argument is necessary, _[]_ argument is optional.
 - !!<a href = "https://github.com/iGotYourBack/TimePlayed/blob/master/README.md#showconfig">showConfig</a>
 - !!<a href = "https://github.com/iGotYourBack/TimePlayed/blob/master/README.md#setdefault">setDefault</a>
 
+## Command descriptions
 ### !!timeplayed [@user]
 View the playtime of yourself or someone else, can be per game.
 _Takes the default guild game if the game argument isn't specified._
