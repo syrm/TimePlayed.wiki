@@ -4,5 +4,5 @@ Welcome to the official wiki of TimePlayed. If you need any more information, pl
 The wiki contains the following pages:
 - <a href="https://github.com/iGotYourBack/TimePlayed/wiki/Commands">Commands</a>
 - Customization/config
-- Issues/bugs/suggestions
+- <a href="https://github.com/iGotYourBack/TimePlayed/wiki/Issues,-bugs-and-suggestions">Issues/bugs/suggestions</a>
 - Self-hosting
