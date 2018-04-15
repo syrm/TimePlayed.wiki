@@ -31,11 +31,11 @@ Set your TimePlayed profile to private. You will also no longer appear in the le
 ### !!setConfig (key) (value)
 Change a config value.
 Visit the <a>Customization/config</a> page to view all the keys with descriptions.
-Example: `!!setConfig prefix -`
+Example: `!!setConfig prefix -`<br>
 **Administrator permission required!**
 ### !!showConfig
-View the current server configuration
+View the current server configuration<br>
 **Administrator permission required!**
 ### !!setDefault
-Set the config back to default
+Set the config back to default<br>
 **Administrator permission required!**
