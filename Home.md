@@ -5,4 +5,5 @@ The wiki contains the following pages:
 - <a href="https://github.com/iGotYourBack/TimePlayed/wiki/2.-Commands">Commands</a>
 - <a href="https://github.com/iGotYourBack/TimePlayed/wiki/3.-Customization-and-config">Customization/config</a>
 - <a href="https://github.com/iGotYourBack/TimePlayed/wiki/2.-Issues,-bugs-and-suggestions">Issues/bugs/suggestions</a>
-- Self-hosting (Coming soon)
+- <a href="https://github.com/iGotYourBack/TimePlayed/wiki/5.-Self-hosting">Self-hosting (Coming soon)</a>
+- Source code
