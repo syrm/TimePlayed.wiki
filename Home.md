@@ -9,4 +9,4 @@ The wiki contains the following pages:
 - <a href="https://github.com/iGotYourBack/TimePlayed/wiki/2.-Issues,-bugs-and-suggestions">4. Issues/bugs/suggestions</a>
 - <a href="https://github.com/iGotYourBack/TimePlayed/wiki/5.-Self-hosting">5. Self-hosting (Coming soon)</a>
 - <a href="https://github.com/iGotYourBack/TimePlayed/wiki/6.-Source-code">6. Source code</a><br>
-Please read carefully before contacting me about questions.
+Please read carefully before contacting me about questions!
