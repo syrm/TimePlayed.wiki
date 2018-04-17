@@ -1,6 +1,6 @@
 ## Welcome
 Welcome to the official wiki of TimePlayed. If you need any more information, please feel free to contact me on discord (xVaql#4581).<br>
-Please read this wiki carefully before contacting me about questions!<br>
+Please read this wiki carefully before contacting me about unclear things.<br>
 **WARNING: THIS BOT IS STILL BETA AND CAN CONTAIN SOME CRASHES/BUGS!**
 ## Content
 The wiki contains the following pages:
