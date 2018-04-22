@@ -1,7 +1,6 @@
 ## Welcome
 Welcome to the official wiki of TimePlayed. If you need any more information, please feel free to contact me on discord (xVaql#4581).<br>
 Please read this wiki carefully before contacting me about unclear things.<br>
-**WARNING: THIS BOT IS STILL BETA AND CAN CRASH SOMETIMES/CONTAIN SOME BUGS!**
 ## Content
 The wiki contains the following pages:
 - <a href="https://github.com/iGotYourBack/TimePlayed/wiki/1.-Installation">1. Installation</a>
