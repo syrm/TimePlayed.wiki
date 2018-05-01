@@ -7,4 +7,4 @@ The wiki contains the following pages:
 - <a href="https://github.com/iGotYourBack/TimePlayed/wiki/2.-Commands">2. Commands</a>
 - <a href="https://github.com/iGotYourBack/TimePlayed/wiki/3.-Customization-and-config">3. Customization/config</a>
 - <a href="https://github.com/iGotYourBack/TimePlayed/wiki/4.-Issues,-bugs-and-suggestions">4. Issues/bugs/suggestions</a>
-- <a href="https://github.com/iGotYourBack/TimePlayed/wiki/5.-Source-code">5. Source code (Coming soon)</a>
+- <a href="https://github.com/iGotYourBack/TimePlayed/wiki/5.-Source-code">5. Source code</a>
