@@ -1,10 +1,2 @@
-## Welcome
-Welcome to the official wiki of TimePlayed. If you need any more information, please feel free to contact me on discord (xVaql#4581).<br>
-Please read this wiki carefully before contacting me about unclear things.<br>
-## Content
-The wiki contains the following pages:
-- <a href="https://github.com/iGotYourBack/TimePlayed/wiki/1.-Installation">1. Installation</a>
-- <a href="https://github.com/iGotYourBack/TimePlayed/wiki/2.-Commands">2. Commands</a>
-- <a href="https://github.com/iGotYourBack/TimePlayed/wiki/3.-Customization-and-config">3. Customization/config</a>
-- <a href="https://github.com/iGotYourBack/TimePlayed/wiki/4.-Issues,-bugs-and-suggestions">4. Issues/bugs/suggestions</a>
-- <a href="https://github.com/iGotYourBack/TimePlayed/wiki/5.-Source-code">5. Source code</a>
+## THIS WIKI HAS BEEN MOVED TO <a href="https://timeplayed.xyz">MY WEBSITE</a>
+If you get redirected by the bot to the wiki in any way, please report it in the <a href="https://discord.gg/G7tEHXS">support server</a>.
