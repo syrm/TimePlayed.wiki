@@ -42,7 +42,7 @@ That's it for installing the dependencies. Now you'll have to create keys.json.
     "beta": false,
     "self-host": true,
     "botToken": "(bot-token)",
-    "mysqlhost": "127.0.0.1",
+    "mysqlhost": "localhost",
     "mysqlpasswd": "(database-password)",
     "mysqlusername": "root"
 }
