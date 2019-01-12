@@ -13,16 +13,23 @@ This section will explain you how to host the bot yourself.
 
 <h2 id="disclaimer">Disclaimer</h2>
 Be aware that you will need some experience with MySQL and your provided hosting operating system to be able to complete this process. <strong>You</strong> are responsible for any security issues or data leaks and you are not allowed to abuse the users logging time in any way. I am only providing you the code to log users' playtime, you are responsible for the data and privacy of your users. You are also <strong>not</strong> allowed to make this bot public or uploading my bot to any Discord bots spreading website. It is meant for private use only, if you would like to manage your own data.
+
+
 <h2 id="download">Downloading</h2>
-1. If not already installed, <a href="https://git-scm.com/downloads">install Git</a>
-2. Open your (git) command line, and enter the directory you would like to install the bot in (using <code>cd (folder name)</code>)
-3. Run the command <code>git clone https://github.com/xVaql/TimePlayed.git</code>
+<ol>
+<li>If not already installed, <a href="https://git-scm.com/downloads">install Git</a></li>
+<li>Open your (git) command line, and enter the directory you would like to install the bot in (using <code>cd (folder name)</code>)</li>
+<li>Run the command <code>git clone https://github.com/xVaql/TimePlayed.git</code></li>
+</ol>
 Now you've downloaded the bot code. You will however need a few more dependencies to get the bot started.
 <h2 id="dependencies">Downloading dependencies</h2>
-1. If not already installed, <a href="https://nodejs.org/en/download/">install NPM</a>
-2. Open the command line and enter the directory the bot is installed in (dir should be named TimePlayed)
-3. Run the following command: <code>npm install discord.js mysql fast-levenshtein</code>
+<ol>
+<li>If not already installed, <a href="https://nodejs.org/en/download/">install NPM</a></li>
+<li>Open the command line and enter the directory the bot is installed in (dir should be named TimePlayed) and run the following command: <code>npm install discord.js mysql fast-levenshtein</code></li>
+</ol>
 That's it for installing the dependencies. Now you'll have to create keys.json.
+
+
 <h2 id="keys">Creating keys.json</h2>
 1. Open your file explorer and enter the directory the bot is installed in
 2. Create a file named keys.json
