@@ -24,7 +24,7 @@ Be aware that you will need some experience with MySQL and your provided hosting
 Now you've downloaded the bot code. You will however need a few more dependencies to get the bot started.
 <h2 id="dependencies">Downloading dependencies</h2>
 <ol>
-<li>If not already installed, <a href="https://nodejs.org/en/download/">install NPM</a> on your computer</li>
+<li>If not already installed, <a href="https://nodejs.org/en/download/">install Node.JS</a> on your computer</li>
 <li>Open the command line and enter the directory the bot is installed in (dir should be named TimePlayed) and run the following command: <code>npm install discord.js mysql fast-levenshtein</code></li>
 </ol>
 That's it for installing the dependencies. Now you'll have to create keys.json.
