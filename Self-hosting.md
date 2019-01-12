@@ -18,7 +18,7 @@ Be aware that you will need some experience with MySQL and your provided hosting
 <h2 id="download">Downloading</h2>
 <ol>
 <li>If not already installed, <a href="https://git-scm.com/downloads">install Git</a> on your computer</li>
-<li>Open your (git) command line, and enter the directory you would like to install the bot in (using <code>cd (folder name)</code>)</li>
+<li>Open your (git) command line, and enter the directory you would like to install the bot in (most commonly using <code>cd (folder name)</code>)</li>
 <li>Run the command <code>git clone https://github.com/xVaql/TimePlayed.git</code></li>
 </ol>
 Now you've downloaded the bot code. You will however need a few more dependencies to get the bot started.
