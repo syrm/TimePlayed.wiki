@@ -64,3 +64,14 @@ That's it for now, the MySQL keys will be explained later
 <li>Open your (MySQL) command line, enter the bot directory, run the following command: <code>mysqldump -u root -p timeplayed < structure.sql</code> and enter your root password you have set while setting up MySQL</li>
 <li>Go back to editing your keys.json and replace <code>(database-password)</code> with the root password of your MySQL database</li>
 </ol>
+That's it for setting up the database, now you can start and invite your bot
+<h2 id="starting-inviting">Starting/Inviting the bot</h2>
+<ol>
+<li>Go to the command line and enter the bot's directory</li>
+<li>Run the following command to start the bot: <code>node bot.js</code>. This is your startup script, whenever you restart your computer you will have to run this command again to start the bot</li>
+Now we're going to invite the bot
+<li>Go back to <a href="https://discordapp.com/developers/applications/">Discord Developers</a>, click on your app and copy your bot's client ID</li>
+<li>Replace <code>(CLIENT_ID)</code> with the ID you just copied in the following link: <code>https://discordapp.com/oauth2/authorize?client_id=(CLIENT_ID)&scope=bot&permissions=268708928</code></li>
+<li>Copy and paste the link into your browser and invite your bot</li>
+</ol>
+That should be it!
