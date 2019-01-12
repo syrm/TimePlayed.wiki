@@ -31,10 +31,11 @@ That's it for installing the dependencies. Now you'll have to create keys.json.
 
 
 <h2 id="keys">Creating keys.json</h2>
-1. Open your file explorer and enter the directory the bot is installed in
-2. Create a file named keys.json
-3. Edit the file using your favorite text editor
-4. Copy and paste the following text into your file:
+<ol>
+<li>Open your file explorer and enter the directory the bot is installed in</li>
+<li>Create a file named keys.json</li>
+<li>Edit the file using your favorite text editor</li>
+<li>Copy and paste the following text into your file:
 <pre><code>
 {
     "beta": false,
@@ -44,10 +45,11 @@ That's it for installing the dependencies. Now you'll have to create keys.json.
     "mysqlpasswd": "(database-password)",
     "mysqlusername": "(database-username)"
 }
-</code></pre>
-5. Go to <a href="https://discordapp.com/developers/applications/">Discord Developers</a>, log in to your Discord account and create a new app
-6. In the app, go to the <code>bot</code> page and create a bot user for your application
-7. Uncheck the <code>Public Bot</code> option
-8. At the bot page, click on <code>Click to Reveal Token</code> and copy the token
-9. In keys.json, replace <code>(bot-token)</code> with your bot's token
+</code></pre></li>
+<li>Go to <a href="https://discordapp.com/developers/applications/">Discord Developers</a>, log in to your Discord account and create a new app</li>
+<li>In the app, go to the <code>bot</code> page and create a bot user for your application</li>
+<li>Uncheck the <code>Public Bot</code> option</li>
+<li>At the bot page, click on <code>Click to Reveal Token</code> and copy the token</li>
+<li>In keys.json, replace <code>(bot-token)</code> with your bot's token</li>
+</ol>
 That's it for now, the MySQL keys will be explained later
