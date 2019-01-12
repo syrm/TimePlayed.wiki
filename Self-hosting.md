@@ -75,7 +75,6 @@ Now we're going to invite the bot
 <li>Replace <code>(CLIENT_ID)</code> with the ID you just copied in the following link: <code>https://discordapp.com/oauth2/authorize?client_id=(CLIENT_ID)&scope=bot&permissions=268708928</code></li>
 <li>Copy and paste the link into your browser and invite your bot</li>
 </ol>
-That should be it!
 
 <h2 id="premium">Adding premium server(s)</h2>
 <ol>
@@ -84,3 +83,6 @@ That should be it!
 <li>Go to your MySQL command line and run the following command: <code>INSERT INTO premium (guildID) VALUES ("(ID)")</code> while replacing <code>(ID)</code> with your server's id
 Repeat step 2 and 3 to add another premium server
 </ol>
+
+That should be it! If everything went right, you should now be able to run TimePlayed commands in your server, and enjoy premium features.
+If you experienced any trouble during this tuturial, please let me know in my <a href="http://support.timeplayed.xyz">support server</a> and I will help you whenever I can.
