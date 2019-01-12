@@ -17,14 +17,14 @@ Be aware that you will need some experience with MySQL and your provided hosting
 
 <h2 id="download">Downloading</h2>
 <ol>
-<li>If not already installed, <a href="https://git-scm.com/downloads">install Git</a></li>
+<li>If not already installed, <a href="https://git-scm.com/downloads">install Git</a> on your computer</li>
 <li>Open your (git) command line, and enter the directory you would like to install the bot in (using <code>cd (folder name)</code>)</li>
 <li>Run the command <code>git clone https://github.com/xVaql/TimePlayed.git</code></li>
 </ol>
 Now you've downloaded the bot code. You will however need a few more dependencies to get the bot started.
 <h2 id="dependencies">Downloading dependencies</h2>
 <ol>
-<li>If not already installed, <a href="https://nodejs.org/en/download/">install NPM</a></li>
+<li>If not already installed, <a href="https://nodejs.org/en/download/">install NPM</a> on your computer</li>
 <li>Open the command line and enter the directory the bot is installed in (dir should be named TimePlayed) and run the following command: <code>npm install discord.js mysql fast-levenshtein</code></li>
 </ol>
 That's it for installing the dependencies. Now you'll have to create keys.json.
@@ -53,8 +53,17 @@ That's it for installing the dependencies. Now you'll have to create keys.json.
 <li>In keys.json, replace <code>(bot-token)</code> with your bot's token</li>
 </ol>
 That's it for now, the MySQL keys will be explained later
+
+
 <h2>Setting up your database</h2>
 <ol>
+<li>If not already installed, <a href="https://dev.mysql.com/downloads/mysql/">install MySQL</a> on your computer (if on Linux, you can run <code>sudo apt-get install mysql-server</code> to install MySQL)</li>
+<li>Follow the setup process, most of the default settings will be fine</li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
 <li></li>
 <li></li>
 <li></li>
