@@ -6,8 +6,8 @@ This section will explain you how to host the bot yourself.
     <li><a href="#download">Downloading the bot and dependencies</a></li>
     <li><a href="#dependencies">Downloading dependencies</a></li>
     <li><a href="#keys">Creating keys.json</a></li>
-    <li><a href="#">Setting up your database</a></li>
-    <li><a href="#">Inviting the bot</a></li>
+    <li><a href="#database">Setting up your database</a></li>
+    <li><a href="#starting-inviting">Starting/Inviting the bot</a></li>
   </ul>
 </table>
 
@@ -41,9 +41,9 @@ That's it for installing the dependencies. Now you'll have to create keys.json.
     "beta": false,
     "self-host": true,
     "botToken": "(bot-token)",
-    "mysqlhost": "(database-ip)",
+    "mysqlhost": "127.0.0.1",
     "mysqlpasswd": "(database-password)",
-    "mysqlusername": "(database-username)"
+    "mysqlusername": "root"
 }
 </code></pre></li>
 <li>Go to <a href="https://discordapp.com/developers/applications/">Discord Developers</a>, log in to your Discord account and create a new app</li>
@@ -55,16 +55,12 @@ That's it for installing the dependencies. Now you'll have to create keys.json.
 That's it for now, the MySQL keys will be explained later
 
 
-<h2>Setting up your database</h2>
+<h2 id="database">Setting up your database</h2>
 <ol>
 <li>If not already installed, <a href="https://dev.mysql.com/downloads/mysql/">install MySQL</a> on your computer (if on Linux, you can run <code>sudo apt-get install mysql-server</code> to install MySQL)</li>
-<li>Follow the setup process, most of the default settings will be fine</li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
+<li>Follow the setup process, make sure to choose a strong password, most of the default settings will be fine</li>
+<li>Make sure the database is running</li>
+<li>Open your MySQL command line and run the following command: <code>CREATE DATABASE timeplayed;</code></li>
+<li>Open your (MySQL) command line, enter the bot directory, run the following command: <code>mysqldump -u root -p timeplayed < structure.sql</code> and enter your root password you have set while setting up MySQL</li>
+<li>Go back to editing your keys.json file and replace <code>(database-password)</code> with the root password of your MySQL database</li>
 </ol>
