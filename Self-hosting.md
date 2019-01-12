@@ -28,7 +28,7 @@ That's it for installing the dependencies. Now you'll have to create keys.json.
 2. Create a file named keys.json
 3. Edit the file using your favorite text editor
 4. Copy and paste the following text into your file:
-<code>
+<pre><code>
 {
     "beta": false,
     "self-host": true,
@@ -37,7 +37,7 @@ That's it for installing the dependencies. Now you'll have to create keys.json.
     "mysqlpasswd": "(database-password)",
     "mysqlusername": "(database-username)"
 }
-</code>
+</code></pre>
 5. Go to <a href="https://discordapp.com/developers/applications/">Discord Developers</a> and create a new app
 6. In the app, go to the <code>bot</code> page and create a bot user for your application
 7. Uncheck the <code>Public Bot</code> option
