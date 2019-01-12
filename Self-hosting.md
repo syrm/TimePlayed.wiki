@@ -62,5 +62,5 @@ That's it for now, the MySQL keys will be explained later
 <li>Make sure the database is running</li>
 <li>Open your MySQL command line and run the following command: <code>CREATE DATABASE timeplayed;</code></li>
 <li>Open your (MySQL) command line, enter the bot directory, run the following command: <code>mysqldump -u root -p timeplayed < structure.sql</code> and enter your root password you have set while setting up MySQL</li>
-<li>Go back to editing your keys.json file and replace <code>(database-password)</code> with the root password of your MySQL database</li>
+<li>Go back to editing your keys.json and replace <code>(database-password)</code> with the root password of your MySQL database</li>
 </ol>
