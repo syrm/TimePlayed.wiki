@@ -8,6 +8,7 @@ This section will explain you how to host the bot yourself.
     <li><a href="#keys">Creating keys.json</a></li>
     <li><a href="#database">Setting up your database</a></li>
     <li><a href="#starting-inviting">Starting/Inviting the bot</a></li>
+    <li><a href="#premium">Adding premium server(s)</a></li>
   </ul>
 </table>
 
@@ -75,3 +76,11 @@ Now we're going to invite the bot
 <li>Copy and paste the link into your browser and invite your bot</li>
 </ol>
 That should be it!
+
+<h2 id="premium">Adding premium server(s)</h2>
+<ol>
+<li>If not already enabled, <a href="https://www.youtube.com/watch?v=mqTNGiSSadE">enable Developer Mode</a> in Discord</li>
+<li>Right click on the server icon you would like to make premium, and click <code>Copy ID</code></li>
+<li>Go to your MySQL command line and run the following command: <code>INSERT INTO premium (guildID) VALUES ("(ID)")</code> while replacing <code>(ID)</code> with your server's id
+Repeat step 2 and 3 to add another premium server
+</ol>
