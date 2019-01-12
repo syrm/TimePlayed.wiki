@@ -76,13 +76,5 @@ Now we're going to invite the bot
 <li>Copy and paste the link into your browser and invite your bot</li>
 </ol>
 
-<h2 id="premium">Adding premium server(s)</h2>
-<ol>
-<li>If not already enabled, <a href="https://www.youtube.com/watch?v=mqTNGiSSadE">enable Developer Mode</a> in Discord</li>
-<li>Right click on the server icon you would like to make premium, and click <code>Copy ID</code></li>
-<li>Go to your MySQL command line and run the following command: <code>INSERT INTO premium (guildID) VALUES ("(ID)")</code> while replacing <code>(ID)</code> with your server's id
-Repeat step 2 and 3 to add another premium server
-</ol>
-
 That should be it! If everything went right, you should now be able to run TimePlayed commands in your server, and enjoy premium features.
 If you experienced any trouble during this tuturial, please let me know in my <a href="http://support.timeplayed.xyz">support server</a> and I will help you whenever I can.
