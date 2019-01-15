@@ -40,7 +40,7 @@ That's it for installing the dependencies. Now you'll have to create keys.json.
 <pre><code>
 {
     "beta": false,
-    "self-host": true,
+    "selfHost": true,
     "botToken": "(bot-token)",
     "mysqlhost": "localhost",
     "mysqlpasswd": "(database-password)",
