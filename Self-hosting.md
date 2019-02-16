@@ -53,7 +53,7 @@ That's it for installing the dependencies. Now you'll have to create keys.json.
 <li>At the bot page, click on <code>Click to Reveal Token</code> and copy the token</li>
 <li>In keys.json, replace <code>(bot-token)</code> with your bot's token</li>
 </ol>
-That's it for now, the MySQL keys will be explained later
+That's it for now, the replacement of the variables will be explained later.
 
 
 <h2 id="database">Setting up your database</h2>
