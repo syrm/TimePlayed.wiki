@@ -60,9 +60,11 @@ That's it for now, the MySQL keys will be explained later
 <ol>
 <li>If not already installed, <a href="https://dev.mysql.com/downloads/mysql/">install MySQL</a> on your computer (if on Linux, you can run <code>sudo apt-get install mysql-server</code> to install MySQL)</li>
 <li>Follow the setup process, make sure to choose a strong password, most of the default settings will be fine</li>
-<li>Make sure the database is running</li>
-<li>Open your MySQL command line and run the following command: <code>CREATE DATABASE timeplayed;</code></li>
-<li>Open your (MySQL) command line, enter the bot directory, run the following command: <code>mysqldump -u root -p timeplayed < structure.sql</code> and enter your root password you have set while setting up MySQL</li>
+<li>Make sure the database is running, if the command in the next step doesn't work run <code>sudo service mysqld start</code> or <code>sudo /etc/init.d/mysql start</code>.</li>
+<li>Open the MySQL command line using <code>mysql -u root -p</code>, and enter the root password of your database you just set.</li>
+<li>Run the following command: <code>CREATE DATABASE timeplayed;</code><br>
+<i>Make sure to add the semicolon at the end of the command, otherwise the command won't run</i></li>
+<li>Close the MySQL command line (by pressing <code>CTRL + C</code> or by running <code>exit</code>), enter the <code>TimePlayed</code> directory, and run the following command: <code>mysqldump -u root -p timeplayed < structure.sql</code> and enter your root password you have set while setting up MySQL</li>
 <li>Go back to editing your keys.json and replace <code>(database-password)</code> with the root password of your MySQL database</li>
 </ol>
 That's it for setting up the database, now you can start and invite your bot
