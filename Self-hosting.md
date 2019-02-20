@@ -8,7 +8,6 @@ This section will explain you how to host the bot yourself.
     <li><a href="#keys">Creating keys.json</a></li>
     <li><a href="#database">Setting up your database</a></li>
     <li><a href="#starting-inviting">Starting/Inviting the bot</a></li>
-    <li><a href="#premium">Adding premium server(s)</a></li>
   </ul>
 </table>
 
