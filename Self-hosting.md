@@ -12,7 +12,7 @@ This section will explain you how to host the bot yourself.
 </table>
 
 <h2 id="disclaimer">Disclaimer</h2>
-Be aware that you will need some experience with MySQL and your provided hosting operating system to be able to complete this process. <strong>You</strong> are responsible for any security issues or data leaks and you are not allowed to abuse the users logging time in any way. I am only providing you the code to log users' playtime, you are responsible for the data and privacy of your users. You are also <strong>not</strong> allowed to make this bot public or uploading my bot to any Discord bots spreading website. It is meant for private use only, if you would like to manage your own data.
+Be aware that you will need some experience with MySQL and your provided hosting operating system to be able to complete this process. <strong>You</strong> are responsible for any security issues or data leaks and you are not allowed to abuse the users logging time in any way. I am only providing you the code to log users' playtime, you are responsible for the data and privacy of your users. You are also <strong>not</strong> allowed to make this bot public or uploading my bot to any Discord bots spreading website. It is meant for private use only, if you would like to manage your own data.https://github.com/xVaql/TimePlayed/wiki/Self-hosting/_edit
 
 
 <h2 id="download">Downloading</h2>
@@ -48,7 +48,7 @@ That's it for installing the dependencies. Now you'll have to create keys.json.
 </code></pre></li>
 <li>Go to <a href="https://discordapp.com/developers/applications/">Discord Developers</a>, log in to your Discord account and create a new app</li>
 <li>In the app, go to the <code>bot</code> page and create a bot user for your application</li>
-<li>Uncheck the <code>Public Bot</code> option</li>
+<li>Uncheck the <code>Public Bot</code> option (self hosting is meant for private use only, you may not host the bot publicly)</li>
 <li>At the bot page, click on <code>Click to Reveal Token</code> and copy the token</li>
 <li>In keys.json, replace <code>(bot-token)</code> with your bot's token</li>
 </ol>
